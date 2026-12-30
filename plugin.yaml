@@ -1,0 +1,11 @@
+name: lumis-themes
+version: 0.1.0
+description: A theme picker for Hermes Desktop and the Webapp with the 200+ color themes provided by Lumis.
+manifest_version: 1
+kind: standalone
+author: Leandro Pereira
+license: MIT
+homepage: https://github.com/leandrocp/hermes-lumis-themes
+capabilities: []
+requires_env: []
+python_dependencies: []
