@@ -147,8 +147,8 @@ writeFileSync(
 export const THEME_LINES = \`${lines.join("\n")}\`;
 `,
 );
-rmSync(new URL("licenses/", root), { recursive: true, force: true });
-cpSync(new URL("dist/licenses/", source), new URL("licenses/licenses/", root), { recursive: true });
-cpSync(new URL("dist/NOTICE.md", source), new URL("licenses/NOTICE.md", root));
-cpSync(new URL("LICENSE", source), new URL("licenses/LICENSE-lumis", root));
+rmSync(new URL("../licenses/", root), { recursive: true, force: true });
+cpSync(new URL("dist/licenses/", source), new URL("../licenses/licenses/", root), { recursive: true });
+cpSync(new URL("dist/NOTICE.md", source), new URL("../licenses/NOTICE.md", root));
+cpSync(new URL("LICENSE", source), new URL("../licenses/LICENSE-lumis", root));
 console.log(`${lines.length} themes of @lumis-sh/themes ${version}`);

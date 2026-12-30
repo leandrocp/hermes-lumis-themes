@@ -1,4 +1,4 @@
-// Lumis themes 0.1.0 for Hermes. Built from src/ by `npm run build`: don't edit this file.
+// Lumis themes 0.1.0 for Hermes. Built from dev/src/ by `npm run build`: don't edit this file.
 // https://github.com/leandrocp/hermes-lumis-themes
 
 // src/plugin.tsx

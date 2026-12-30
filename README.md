@@ -20,13 +20,14 @@ and the Webapp.
 
 ## Install
 
-In Hermes, open **Hermes Market → Plugins** (**Capabilities → Plugins** in the classic interface), choose **Install from
-Git** and enter `leandrocp/hermes-lumis-themes`. Then switch **Lumis themes** on.
+1. In Hermes, open **Hermes Market → Plugins** (**Capabilities → Plugins** in the classic interface).
+2. Click **+** and paste `https://github.com/leandrocp/hermes-lumis-themes`.
+3. Under **Installed**, open **lumis-themes** and switch it on.
 
 Install it in the app you look at: Hermes Desktop loads plugins from its own computer, even when its agents run on
 another one.
 
-If Hermes runs on this computer, the terminal works too:
+If Hermes runs on this computer, the terminal can do the first two steps:
 
 ```sh
 hermes plugins install leandrocp/hermes-lumis-themes --enable
@@ -54,11 +55,12 @@ picked there shows in both light and dark.
 ## Develop
 
 ```sh
+cd dev
 npm install --ignore-scripts
 npm run format
 npm run check
 npm test
-npm run build         # writes desktop/plugin.js, the file Hermes loads
+npm run build         # writes ../desktop/plugin.js, the file Hermes loads
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how themes are turned into Hermes' colors, how to update them, and how to try

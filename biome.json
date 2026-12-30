@@ -1,5 +1,0 @@
-{
-	"root": true,
-	"files": { "includes": ["**", "!desktop/plugin.js", "!licenses", "!src/themes.ts"] },
-	"formatter": { "indentStyle": "tab", "lineWidth": 120 }
-}
